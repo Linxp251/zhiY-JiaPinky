@@ -1,0 +1,35 @@
+# ============ 归档与中间产物（非项目资产 / 可重新生成）============
+_archive/
+processed_data/
+
+# ============ 模型权重（可用 train.py 重新训练生成）============
+*.pth
+
+# ============ 数据库备份 ============
+database/backup/
+
+# ============ Java / Maven ============
+backend/target/
+*.class
+
+# ============ Node / 前端 ============
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# ============ Python ============
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ============ IDE ============
+.idea/
+*.iml
+
+# ============ 系统 ============
+.DS_Store
+Thumbs.db
+
+# ============ 图表工具（miora-canvas）的编辑状态文件 ============
+*.miora
